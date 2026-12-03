@@ -446,3 +446,4 @@ These community-maintained collections also contain demos and articles; those en
 
 - [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) — Public demonstrations grouped by robot-control and engineering workflows.
 - [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) — A collection of robot-use-agent papers, tools, benchmarks, and public demos.
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — Curated references for robot learning datasets, simulators, platforms, and benchmarks.

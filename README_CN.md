@@ -446,3 +446,4 @@
 
 - [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) — 按机器人控制及工程工作流整理的公开演示合集。
 - [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) — 整理 robot-use agent 论文、工具、评测与公开演示的资源库。
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) — 汇总机器人学习数据集、仿真环境、平台与评测基准。
